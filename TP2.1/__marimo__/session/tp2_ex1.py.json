@@ -47,14 +47,7 @@
     {
       "id": "bkHC",
       "code_hash": "3ca39ca54feaf240b7806f8dd7432ff1",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
@@ -73,14 +66,7 @@
     {
       "id": "PKri",
       "code_hash": "3071673e659d0bcb2453b658ee82471e",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
@@ -105,14 +91,7 @@
     {
       "id": "BYtC",
       "code_hash": "5677fb92094005ab5e0afe5d82d65793",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
@@ -131,14 +110,7 @@
     {
       "id": "Kclp",
       "code_hash": "e0101c8c2268ac742ee93239e6a35ff7",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
@@ -163,14 +135,7 @@
     {
       "id": "nWHF",
       "code_hash": "e0a4c8ad264a7c832c34c11fa6506dc8",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
@@ -195,27 +160,13 @@
     {
       "id": "ROlb",
       "code_hash": "fb12133ad0908286b4b531ab4ed02ccf",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
       "id": "qnkX",
       "code_hash": "99ea1ad79f513eea752e7eef9cdb2ca3",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
@@ -234,14 +185,7 @@
     {
       "id": "Vxnm",
       "code_hash": "449c5ba2dba3566c90bdacf6af62bc0b",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
@@ -260,39 +204,18 @@
     {
       "id": "ulZA",
       "code_hash": "361b37a002429f5f59c3d7539ae3e617",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
       "id": "ecfG",
       "code_hash": "d56d8187afb35969a277def2cb05b94a",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
-      "console": [
-        {
-          "type": "stream",
-          "name": "stdout",
-          "text": "Estado 0:\n- - + - - - - - + - - - - - - - + - - \n+ \u25a0 \u25a0 \u25a0 . . . . . . . . . . . . . . - \n+ \u25a0 \u25a0 \u25a0 . . . . . . . . . . . . . . - \n- \u25a0 \u25a0 \u25a0 . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- - - - - - - - - - - - - - - - - - - \n\nEstado 1:\n- - + - - - - - + - - - - - - - + - - \n+ . . . . . . . . . . . . . . . . . - \n+ . . . \u25a0 . . . . . . . . . . . . . - \n- . . \u25a0 . . . . . . . . . . . . . . - \n- \u25a0 \u25a0 . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- - - - - - - - - - - - - - - - - - - \nc\u00e9lulas que mudaram: 13\n\nEstado 2:\n- - + - - - - - + - - - - - - - + - - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- \u25a0 \u25a0 \u25a0 . . . . . . . . . . . . . . - \n- \u25a0 \u25a0 . . . . . . . . . . . . . . . - \n+ . \u25a0 . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n- - - - - - - - - - - - - - - - - - - \nc\u00e9lulas que mudaram: 8\n\nEstado 3:\n- - + - - - - - + - - - - - - - + - - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . \u25a0 . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . \u25a0 . . . . . . . . . . . . . . . - \n+ . \u25a0 . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- \u25a0 . . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n+ . \u25a0 . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n- - - - - - - - - - - - - - - - - - - \nc\u00e9lulas que mudaram: 9\n\n",
-          "mimetype": "text/plain"
-        }
-      ]
+      "outputs": [],
+      "console": []
     },
     {
-      "id": "DDVP",
-      "code_hash": "ecfbcbc00fa539940f324b6d6c282ff7",
+      "id": "Pvdt",
+      "code_hash": "5dc0144a3c498b837250b242f936ff30",
       "outputs": [
         {
           "type": "data",
@@ -304,7 +227,7 @@
       "console": []
     },
     {
-      "id": "Pvdt",
+      "id": "ZBYS",
       "code_hash": "010aba4794c524b71b47de43a8d4fefc",
       "outputs": [
         {
@@ -317,40 +240,19 @@
       "console": []
     },
     {
-      "id": "ZBYS",
+      "id": "aLJB",
       "code_hash": "d82585af543a4d536005dab65b2de762",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
-      "id": "aLJB",
+      "id": "nHfw",
       "code_hash": "1bd95f680a8cfe7423f9f3e13b31ac92",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
-      "console": [
-        {
-          "type": "stream",
-          "name": "stdout",
-          "text": "Nenhum contra-exemplo encontrado com at\u00e9 10 estados\nResultado: True  (modo s\u00edncrono)\nTempo: 6.21 s\n",
-          "mimetype": "text/plain"
-        }
-      ]
+      "outputs": [],
+      "console": []
     },
     {
-      "id": "nHfw",
+      "id": "xXTn",
       "code_hash": "bf405718e66641335766b67b4d42459f",
       "outputs": [
         {
@@ -363,7 +265,7 @@
       "console": []
     },
     {
-      "id": "lWUw",
+      "id": "AjVT",
       "code_hash": "e1d92554f4a317bda6509aa82d90092e",
       "outputs": [
         {
@@ -376,40 +278,19 @@
       "console": []
     },
     {
-      "id": "DaKt",
+      "id": "pHFh",
       "code_hash": "ee57664fb2fbcc3262066432f77fc2f1",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
-      "id": "WZdP",
+      "id": "NCOB",
       "code_hash": "90bf13e25ad5bcaf7087e84b79f8b77f",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
-      "console": [
-        {
-          "type": "stream",
-          "name": "stdout",
-          "text": "k = 1: falha no passo indutivo\n   tempo: 0.40 s\nk = 2: falha no passo indutivo\n   tempo: 1.15 s\nk = 3: falha no passo indutivo\n   tempo: 1.96 s\nk = 4: falha no passo indutivo\n   tempo: 3.07 s\nk = 5: falha no passo indutivo\n   tempo: 10.14 s\nk = 6: falha no passo indutivo\n   tempo: 48.66 s\n",
-          "mimetype": "text/plain"
-        }
-      ]
+      "outputs": [],
+      "console": []
     },
     {
-      "id": "awOt",
+      "id": "aqbW",
       "code_hash": "75f401a2ab5ecde8338afb986905ef1a",
       "outputs": [
         {
@@ -422,40 +303,19 @@
       "console": []
     },
     {
-      "id": "SWde",
+      "id": "TRpd",
       "code_hash": "63e25e05b46f7f8d8f83a37ca5c24fb3",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
-      "id": "pWSI",
+      "id": "TXez",
       "code_hash": "53023896f91fc0ae45b3cf5e64bbe41a",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
-      "console": [
-        {
-          "type": "stream",
-          "name": "stdout",
-          "text": "estados alcan\u00e7\u00e1veis distintos: 6\nalcancavel \u2227 erro: unsat (esperado: unsat)\nk = 1: propriedade provada por k-indu\u00e7\u00e3o\n   tempo: 0.47 s\n",
-          "mimetype": "text/plain"
-        }
-      ]
+      "outputs": [],
+      "console": []
     },
     {
-      "id": "wwFa",
+      "id": "dNNg",
       "code_hash": "cddb1e6ccd86a67318d2b3e1b4793f4e",
       "outputs": [
         {
@@ -468,7 +328,7 @@
       "console": []
     },
     {
-      "id": "xXTn",
+      "id": "yCnT",
       "code_hash": "a1ebfebfb4cb6c8eb93e22d912194f2c",
       "outputs": [
         {
@@ -481,40 +341,19 @@
       "console": []
     },
     {
-      "id": "AjVT",
+      "id": "wlCL",
       "code_hash": "d0016f684fc827d3c8ca3bd5e88307a3",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
+      "outputs": [],
       "console": []
     },
     {
-      "id": "pHFh",
+      "id": "kqZH",
       "code_hash": "d8af68fdeeda8b56e250c2a2897aaa0b",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
-      "console": [
-        {
-          "type": "stream",
-          "name": "stdout",
-          "text": "Contra-exemplo encontrado com 6 estados:\nEstado 0:\n- - + - - - - - + - - - - - - - + - - \n+ \u25a0 \u25a0 \u25a0 . . . . . . . . . . . . . . - \n+ \u25a0 \u25a0 \u25a0 . . . . . . . . . . . . . . - \n- \u25a0 \u25a0 \u25a0 . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- - - - - - - - - - - - - - - - - - - \n\nEstado 1:\n- - + - - - - - + - - - - - - - + - - \n+ . . . . . . . . . . . . . . . . . - \n+ . . . \u25a0 . . . . . . . . . . . . . - \n- . . \u25a0 . . . . . . . . . . . . . . - \n- \u25a0 \u25a0 . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- - - - - - - - - - - - - - - - - - - \n\nEstado 2:\n- - + - - - - - + - - - - - - - + - - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- \u25a0 \u25a0 \u25a0 . . . . . . . . . . . . . . - \n- \u25a0 \u25a0 . . . . . . . . . . . . . . . - \n+ . \u25a0 . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n- - - - - - - - - - - - - - - - - - - \n\nEstado 3:\n- - + - - - - - + - - - - - - - + - - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . \u25a0 . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . \u25a0 . . . . . . . . . . . . . . . - \n+ . \u25a0 . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- \u25a0 . . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n+ . \u25a0 . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n- - - - - - - - - - - - - - - - - - - \n\nEstado 4:\n- - + - - - - - + - - - - - - - + - - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n+ . \u25a0 . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- \u25a0 . . . . . . . . . . . . . . . . - \n+ . \u25a0 . . . . . . . . . . . . . . . - \n+ . \u25a0 . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n- - - - - - - - - - - - - - - - - - - \n\nEstado 5:\n- - + - - - - - + - - - - - - - + - - \n+ . \u25a0 . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- \u25a0 . . . . . . . . . . . . . . . . - \n+ . \u25a0 . . . . . . . . . . . . . . . - \n+ . \u25a0 . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n- - - - - - - - - - - - - - - - - - - \n\nLa\u00e7o: do estado 5 volta ao estado 5\nA c\u00e9lula (1,1) fica permanentemente morta\nResultado: False  (modo s\u00edncrono)\nTempo: 5.93 s\n",
-          "mimetype": "text/plain"
-        }
-      ]
+      "outputs": [],
+      "console": []
     },
     {
-      "id": "NCOB",
+      "id": "wAgl",
       "code_hash": "aff3a2b9e45b521216c1563f6f5bf32f",
       "outputs": [
         {
@@ -527,7 +366,7 @@
       "console": []
     },
     {
-      "id": "xwKe",
+      "id": "rEll",
       "code_hash": "907224da38a4180296424f7c28d67118",
       "outputs": [
         {
@@ -540,13 +379,26 @@
       "console": []
     },
     {
-      "id": "bSZP",
+      "id": "dGlV",
       "code_hash": "8c617ecdbc1931ba2bf9ab6d64717098",
       "outputs": [
         {
           "type": "data",
           "data": {
             "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"conclusao\">Conclus\u00e3o</h2>\n<table>\n<thead>\n<tr>\n<th>Propriedade</th>\n<th>S\u00edncrono</th>\n<th>Ass\u00edncrono</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>P1</strong> \u2014 nunca se alcan\u00e7a o erro</td>\n<td>v\u00e1lida (k-indu\u00e7\u00e3o)</td>\n<td>falsa (contra-exemplo com 10 estados)</td>\n</tr>\n<tr>\n<td><strong>P2</strong> \u2014 nenhuma c\u00e9lula permanentemente constante</td>\n<td>falsa (estado est\u00e1vel)</td>\n<td>falsa (la\u00e7o de 1 estado)</td>\n</tr>\n</tbody>\n</table>\n<span class=\"paragraph\">Resultados para <marimo-tex class=\"arithmatex\">||(N = 17||)</marimo-tex> e <code>SEED = 42</code>. A diferen\u00e7a entre os modos vem do\nn\u00e3o-determinismo da transi\u00e7\u00e3o ass\u00edncrona: o solver pode escolher a c\u00e9lula que\ntransita da forma mais desfavor\u00e1vel.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "xKRx",
+      "code_hash": "133d56c843ef5193bf6a2a9905ad1d42",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"dialogo-com-ferramentas-llm\">Di\u00e1logo com ferramentas LLM</h2>\n<span class=\"paragraph\">O desenvolvimento deste trabalho foi apoiado por um assistente de IA (Claude).\nA conversa, com as d\u00favidas colocadas, o c\u00f3digo revisto e as decis\u00f5es de\nmodela\u00e7\u00e3o discutidas, est\u00e1 dispon\u00edvel em: <a href=\"https://claude.ai/share/a9a26b0b-5df8-4c50-afe8-43780ef20dc5\" rel=\"noopener noreferrer\" target=\"_blank\">https://claude.ai/share/a9a26b0b-5df8-4c50-afe8-43780ef20dc5</a></span></span>"
           }
         }
       ],
