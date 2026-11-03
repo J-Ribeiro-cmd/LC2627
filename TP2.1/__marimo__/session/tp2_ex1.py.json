@@ -58,7 +58,7 @@
       "console": []
     },
     {
-      "id": "rVuh",
+      "id": "lEQa",
       "code_hash": "cd35f2e884c7a01b6269c8a6c0bba1c6",
       "outputs": [
         {
@@ -71,7 +71,7 @@
       "console": []
     },
     {
-      "id": "nwYZ",
+      "id": "PKri",
       "code_hash": "3071673e659d0bcb2453b658ee82471e",
       "outputs": [
         {
@@ -84,27 +84,13 @@
       "console": []
     },
     {
-      "id": "jZLQ",
+      "id": "Xref",
       "code_hash": "ccfe25c23dd52cd9b70e230c2eb172e9",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
-      "console": [
-        {
-          "type": "stream",
-          "name": "stdout",
-          "text": "normais: 289  esperado: 289\nconstantes: 72  esperado: 72\n0 0 1 0 0 0 0 0 1 0 0 0 0 0 0 0 1 0 0\n1 . . . . . . . . . . . . . . . . . 0\n1 . . . . . . . . . . . . . . . . . 0\n0 . . . . . . . . . . . . . . . . . 0\n0 . . . . . . . . . . . . . . . . . 0\n1 . . . . . . . . . . . . . . . . . 0\n1 . . . . . . . . . . . . . . . . . 0\n1 . . . . . . . . . . . . . . . . . 0\n0 . . . . . . . . . . . . . . . . . 0\n0 . . . . . . . . . . . . . . . . . 0\n1 . . . . . . . . . . . . . . . . . 0\n0 . . . . . . . . . . . . . . . . . 0\n0 . . . . . . . . . . . . . . . . . 0\n1 . . . . . . . . . . . . . . . . . 0\n0 . . . . . . . . . . . . . . . . . 0\n1 . . . . . . . . . . . . . . . . . 0\n1 . . . . . . . . . . . . . . . . . 0\n1 . . . . . . . . . . . . . . . . . 0\n0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0\n",
-          "mimetype": "text/plain"
-        }
-      ]
+      "outputs": [],
+      "console": []
     },
     {
-      "id": "lEQa",
+      "id": "SFPL",
       "code_hash": "46ec4e04a8f0fa9fdd095796dd116849",
       "outputs": [
         {
@@ -117,8 +103,8 @@
       "console": []
     },
     {
-      "id": "PKri",
-      "code_hash": "9d85416461f4c3457720cf5e50537896",
+      "id": "BYtC",
+      "code_hash": "5677fb92094005ab5e0afe5d82d65793",
       "outputs": [
         {
           "type": "data",
@@ -130,7 +116,7 @@
       "console": []
     },
     {
-      "id": "Xref",
+      "id": "RGSE",
       "code_hash": "6c37f76d53c68a28cb066ce64a807778",
       "outputs": [
         {
@@ -143,7 +129,7 @@
       "console": []
     },
     {
-      "id": "SFPL",
+      "id": "Kclp",
       "code_hash": "e0101c8c2268ac742ee93239e6a35ff7",
       "outputs": [
         {
@@ -156,28 +142,14 @@
       "console": []
     },
     {
-      "id": "BGBe",
+      "id": "emfo",
       "code_hash": "0d8365facd3af427934fd569683db0ed",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
-      "console": [
-        {
-          "type": "stream",
-          "name": "stdout",
-          "text": "init \u00e9 satisfaz\u00edvel: sat\ninit \u2227 erro: unsat\n",
-          "mimetype": "text/plain"
-        }
-      ]
+      "outputs": [],
+      "console": []
     },
     {
-      "id": "uMRz",
-      "code_hash": "b43ec09261da8a871f8df27c1c18c036",
+      "id": "Hstk",
+      "code_hash": "a741af404d1e01d5dfb488bf515450d7",
       "outputs": [
         {
           "type": "data",
@@ -189,7 +161,7 @@
       "console": []
     },
     {
-      "id": "Qblq",
+      "id": "nWHF",
       "code_hash": "e0a4c8ad264a7c832c34c11fa6506dc8",
       "outputs": [
         {
@@ -202,27 +174,13 @@
       "console": []
     },
     {
-      "id": "ZJka",
-      "code_hash": "4e85cdee0a335dd4003895387fcd55b9",
-      "outputs": [
-        {
-          "type": "data",
-          "data": {
-            "text/plain": ""
-          }
-        }
-      ],
-      "console": [
-        {
-          "type": "stream",
-          "name": "stdout",
-          "text": "(2, 2) | atual: True | vizinhos vivos: 8 | pr\u00f3ximo: False\n(3, 3) | atual: True | vizinhos vivos: 3 | pr\u00f3ximo: True\n(4, 2) | atual: False | vizinhos vivos: 3 | pr\u00f3ximo: True\n(2, 4) | atual: False | vizinhos vivos: 3 | pr\u00f3ximo: True\n(10, 10) | atual: False | vizinhos vivos: 0 | pr\u00f3ximo: False\n",
-          "mimetype": "text/plain"
-        }
-      ]
+      "id": "iLit",
+      "code_hash": "4f91f63cdfb8fd2825b0ae891f9a5f64",
+      "outputs": [],
+      "console": []
     },
     {
-      "id": "tsmi",
+      "id": "ZHCJ",
       "code_hash": "ccf3a559812d9aed5e95ef81b18fc74c",
       "outputs": [
         {
@@ -235,7 +193,7 @@
       "console": []
     },
     {
-      "id": "oVOE",
+      "id": "ROlb",
       "code_hash": "fb12133ad0908286b4b531ab4ed02ccf",
       "outputs": [
         {
@@ -248,7 +206,7 @@
       "console": []
     },
     {
-      "id": "BBCR",
+      "id": "qnkX",
       "code_hash": "99ea1ad79f513eea752e7eef9cdb2ca3",
       "outputs": [
         {
@@ -261,7 +219,7 @@
       "console": []
     },
     {
-      "id": "dzzd",
+      "id": "TqIu",
       "code_hash": "3b0706d21c21a6d82ab9a4acbdc1b39b",
       "outputs": [
         {
@@ -274,7 +232,7 @@
       "console": []
     },
     {
-      "id": "agIS",
+      "id": "Vxnm",
       "code_hash": "449c5ba2dba3566c90bdacf6af62bc0b",
       "outputs": [
         {
@@ -287,7 +245,7 @@
       "console": []
     },
     {
-      "id": "xqYE",
+      "id": "DnEU",
       "code_hash": "10206b01669113d3cd17b58641afd7b7",
       "outputs": [
         {
@@ -300,7 +258,7 @@
       "console": []
     },
     {
-      "id": "Vvag",
+      "id": "ulZA",
       "code_hash": "361b37a002429f5f59c3d7539ae3e617",
       "outputs": [
         {
@@ -313,8 +271,8 @@
       "console": []
     },
     {
-      "id": "UAAg",
-      "code_hash": "6d145d935baf1d535360894768661cbd",
+      "id": "ecfG",
+      "code_hash": "d56d8187afb35969a277def2cb05b94a",
       "outputs": [
         {
           "type": "data",
@@ -333,7 +291,20 @@
       ]
     },
     {
-      "id": "AMaZ",
+      "id": "DDVP",
+      "code_hash": "ecfbcbc00fa539940f324b6d6c282ff7",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">No estado 1 o centro do bloco morre e nascem c\u00e9lulas \u00e0 volta,\ncomo previsto no teste da regra. Junto \u00e0 margem esquerda nascem c\u00e9lulas porque\nt\u00eam c\u00e9lulas iniciais vivas como vizinhas. No modo ass\u00edncrono muda no m\u00e1ximo uma\nc\u00e9lula por passo.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "Pvdt",
       "code_hash": "010aba4794c524b71b47de43a8d4fefc",
       "outputs": [
         {
@@ -346,7 +317,7 @@
       "console": []
     },
     {
-      "id": "UKyi",
+      "id": "ZBYS",
       "code_hash": "d82585af543a4d536005dab65b2de762",
       "outputs": [
         {
@@ -359,7 +330,7 @@
       "console": []
     },
     {
-      "id": "ajWN",
+      "id": "aLJB",
       "code_hash": "1bd95f680a8cfe7423f9f3e13b31ac92",
       "outputs": [
         {
@@ -373,13 +344,13 @@
         {
           "type": "stream",
           "name": "stdout",
-          "text": "Nenhum contra-exemplo encontrado com at\u00e9 10 estados\nResultado: True  (modo s\u00edncrono)\nTempo: 6.03 s\n",
+          "text": "Nenhum contra-exemplo encontrado com at\u00e9 10 estados\nResultado: True  (modo s\u00edncrono)\nTempo: 6.21 s\n",
           "mimetype": "text/plain"
         }
       ]
     },
     {
-      "id": "Rscd",
+      "id": "nHfw",
       "code_hash": "bf405718e66641335766b67b4d42459f",
       "outputs": [
         {
@@ -392,7 +363,112 @@
       "console": []
     },
     {
-      "id": "gdmD",
+      "id": "lWUw",
+      "code_hash": "e1d92554f4a317bda6509aa82d90092e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h3 id=\"prova-da-p1-por-k-inducao-modo-sincrono\">Prova da P1 por k-indu\u00e7\u00e3o (modo s\u00edncrono)</h3>\n<span class=\"paragraph\">O BMC s\u00f3 garante a propriedade nos primeiros <marimo-tex class=\"arithmatex\">||(K||)</marimo-tex> estados. Para a provar em\nqualquer execu\u00e7\u00e3o usamos <strong>k-indu\u00e7\u00e3o</strong> (ficha 8), que verifica:</span>\n<ul>\n<li><strong>caso base</strong> \u2014 nos primeiros <marimo-tex class=\"arithmatex\">||(k||)</marimo-tex> estados a partir do estado inicial o\n  invariante nunca falha;</li>\n<li><strong>passo indutivo</strong> \u2014 para quaisquer <marimo-tex class=\"arithmatex\">||(k||)</marimo-tex> estados consecutivos ligados por\n  transi\u00e7\u00f5es onde o invariante vale, o invariante vale tamb\u00e9m no estado seguinte.</li>\n</ul>\n<span class=\"paragraph\">Ambas as condi\u00e7\u00f5es s\u00e3o testadas procurando contra-exemplos com o solver. No modo\nass\u00edncrono a P1 j\u00e1 foi refutada pelo BMC, pelo que a k-indu\u00e7\u00e3o s\u00f3 se aplica ao\nmodo s\u00edncrono.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "DaKt",
+      "code_hash": "ee57664fb2fbcc3262066432f77fc2f1",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "WZdP",
+      "code_hash": "90bf13e25ad5bcaf7087e84b79f8b77f",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "k = 1: falha no passo indutivo\n   tempo: 0.40 s\nk = 2: falha no passo indutivo\n   tempo: 1.15 s\nk = 3: falha no passo indutivo\n   tempo: 1.96 s\nk = 4: falha no passo indutivo\n   tempo: 3.07 s\nk = 5: falha no passo indutivo\n   tempo: 10.14 s\nk = 6: falha no passo indutivo\n   tempo: 48.66 s\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "awOt",
+      "code_hash": "75f401a2ab5ecde8338afb986905ef1a",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\">O passo indutivo falha porque o solver encontra estados <strong>n\u00e3o alcan\u00e7\u00e1veis</strong> a\npartir do estado inicial (por exemplo, poucas c\u00e9lulas vivas isoladas que morrem\nno passo seguinte). \u00c9 preciso um invariante <strong>mais forte</strong>.</span>\n<span class=\"paragraph\">Como a transi\u00e7\u00e3o s\u00edncrona \u00e9 determinista, a execu\u00e7\u00e3o \u00e9 \u00fanica e, a partir de certo\nestado, repete-se. Calculamos com o solver a lista dos estados alcan\u00e7\u00e1veis\n<marimo-tex class=\"arithmatex\">||(s_0, \\dots, s_m||)</marimo-tex> (at\u00e9 \u00e0 primeira repeti\u00e7\u00e3o) e usamos o invariante</span>\n<marimo-tex class=\"arithmatex\">||[alcancavel(s) \\equiv \\bigvee_{i=0}^{m} (s = s_i)||]</marimo-tex><span class=\"paragraph\">que \u00e9 indutivo (o sucessor de cada <marimo-tex class=\"arithmatex\">||(s_i||)</marimo-tex> est\u00e1 na lista) e mais forte que\n<marimo-tex class=\"arithmatex\">||(\\neg erro||)</marimo-tex> (nenhum <marimo-tex class=\"arithmatex\">||(s_i||)</marimo-tex> tem todas as c\u00e9lulas mortas).</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "SWde",
+      "code_hash": "63e25e05b46f7f8d8f83a37ca5c24fb3",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "pWSI",
+      "code_hash": "53023896f91fc0ae45b3cf5e64bbe41a",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "estados alcan\u00e7\u00e1veis distintos: 6\nalcancavel \u2227 erro: unsat (esperado: unsat)\nk = 1: propriedade provada por k-indu\u00e7\u00e3o\n   tempo: 0.47 s\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "wwFa",
+      "code_hash": "cddb1e6ccd86a67318d2b3e1b4793f4e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><span class=\"paragraph\"><strong>Resultado.</strong> Com o invariante <marimo-tex class=\"arithmatex\">||(\\neg erro||)</marimo-tex> o passo indutivo falha (para os\nvalores de <marimo-tex class=\"arithmatex\">||(k||)</marimo-tex> testados), por causa de estados n\u00e3o alcan\u00e7\u00e1veis. Com o invariante\nmais forte <marimo-tex class=\"arithmatex\">||(alcancavel||)</marimo-tex> (6 estados distintos) a k-indu\u00e7\u00e3o prova a propriedade\ncom <marimo-tex class=\"arithmatex\">||(k = 1||)</marimo-tex>, e o solver confirma que <marimo-tex class=\"arithmatex\">||(alcancavel \\wedge erro||)</marimo-tex> \u00e9 insatisfaz\u00edvel.\nLogo, <strong>no modo s\u00edncrono a P1 \u00e9 v\u00e1lida</strong>: nunca se alcan\u00e7a o estado de erro.</span></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "xXTn",
       "code_hash": "a1ebfebfb4cb6c8eb93e22d912194f2c",
       "outputs": [
         {
@@ -405,7 +481,7 @@
       "console": []
     },
     {
-      "id": "IpDu",
+      "id": "AjVT",
       "code_hash": "d0016f684fc827d3c8ca3bd5e88307a3",
       "outputs": [
         {
@@ -418,7 +494,7 @@
       "console": []
     },
     {
-      "id": "CAZI",
+      "id": "pHFh",
       "code_hash": "d8af68fdeeda8b56e250c2a2897aaa0b",
       "outputs": [
         {
@@ -432,19 +508,45 @@
         {
           "type": "stream",
           "name": "stdout",
-          "text": "Contra-exemplo encontrado com 6 estados:\nEstado 0:\n- - + - - - - - + - - - - - - - + - - \n+ \u25a0 \u25a0 \u25a0 . . . . . . . . . . . . . . - \n+ \u25a0 \u25a0 \u25a0 . . . . . . . . . . . . . . - \n- \u25a0 \u25a0 \u25a0 . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- - - - - - - - - - - - - - - - - - - \n\nEstado 1:\n- - + - - - - - + - - - - - - - + - - \n+ . . . . . . . . . . . . . . . . . - \n+ . . . \u25a0 . . . . . . . . . . . . . - \n- . . \u25a0 . . . . . . . . . . . . . . - \n- \u25a0 \u25a0 . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- - - - - - - - - - - - - - - - - - - \n\nEstado 2:\n- - + - - - - - + - - - - - - - + - - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- \u25a0 \u25a0 \u25a0 . . . . . . . . . . . . . . - \n- \u25a0 \u25a0 . . . . . . . . . . . . . . . - \n+ . \u25a0 . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n- - - - - - - - - - - - - - - - - - - \n\nEstado 3:\n- - + - - - - - + - - - - - - - + - - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . \u25a0 . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . \u25a0 . . . . . . . . . . . . . . . - \n+ . \u25a0 . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- \u25a0 . . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n+ . \u25a0 . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n- - - - - - - - - - - - - - - - - - - \n\nEstado 4:\n- - + - - - - - + - - - - - - - + - - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n+ . \u25a0 . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- \u25a0 . . . . . . . . . . . . . . . . - \n+ . \u25a0 . . . . . . . . . . . . . . . - \n+ . \u25a0 . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n- - - - - - - - - - - - - - - - - - - \n\nEstado 5:\n- - + - - - - - + - - - - - - - + - - \n+ . \u25a0 . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- \u25a0 . . . . . . . . . . . . . . . . - \n+ . \u25a0 . . . . . . . . . . . . . . . - \n+ . \u25a0 . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n- - - - - - - - - - - - - - - - - - - \n\nLa\u00e7o: do estado 5 volta ao estado 5\nA c\u00e9lula (1,1) fica permanentemente morta\nResultado: False  (modo s\u00edncrono)\nTempo: 5.86 s\n",
+          "text": "Contra-exemplo encontrado com 6 estados:\nEstado 0:\n- - + - - - - - + - - - - - - - + - - \n+ \u25a0 \u25a0 \u25a0 . . . . . . . . . . . . . . - \n+ \u25a0 \u25a0 \u25a0 . . . . . . . . . . . . . . - \n- \u25a0 \u25a0 \u25a0 . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- - - - - - - - - - - - - - - - - - - \n\nEstado 1:\n- - + - - - - - + - - - - - - - + - - \n+ . . . . . . . . . . . . . . . . . - \n+ . . . \u25a0 . . . . . . . . . . . . . - \n- . . \u25a0 . . . . . . . . . . . . . . - \n- \u25a0 \u25a0 . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- - - - - - - - - - - - - - - - - - - \n\nEstado 2:\n- - + - - - - - + - - - - - - - + - - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- \u25a0 \u25a0 \u25a0 . . . . . . . . . . . . . . - \n- \u25a0 \u25a0 . . . . . . . . . . . . . . . - \n+ . \u25a0 . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n- - - - - - - - - - - - - - - - - - - \n\nEstado 3:\n- - + - - - - - + - - - - - - - + - - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . \u25a0 . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . \u25a0 . . . . . . . . . . . . . . . - \n+ . \u25a0 . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- \u25a0 . . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n+ . \u25a0 . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n- - - - - - - - - - - - - - - - - - - \n\nEstado 4:\n- - + - - - - - + - - - - - - - + - - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n+ . \u25a0 . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- \u25a0 . . . . . . . . . . . . . . . . - \n+ . \u25a0 . . . . . . . . . . . . . . . - \n+ . \u25a0 . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n- - - - - - - - - - - - - - - - - - - \n\nEstado 5:\n- - + - - - - - + - - - - - - - + - - \n+ . \u25a0 . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n- . . . . . . . . . . . . . . . . . - \n+ . . . . . . . . . . . . . . . . . - \n- \u25a0 . . . . . . . . . . . . . . . . - \n+ . \u25a0 . . . . . . . . . . . . . . . - \n+ . \u25a0 . . . . . . . . . . . . . . . - \n+ \u25a0 . . . . . . . . . . . . . . . . - \n- - - - - - - - - - - - - - - - - - - \n\nLa\u00e7o: do estado 5 volta ao estado 5\nA c\u00e9lula (1,1) fica permanentemente morta\nResultado: False  (modo s\u00edncrono)\nTempo: 5.93 s\n",
           "mimetype": "text/plain"
         }
       ]
     },
     {
-      "id": "xrPE",
-      "code_hash": "4f1426dedbd4fff23913361f6e4c1cb7",
+      "id": "NCOB",
+      "code_hash": "aff3a2b9e45b521216c1563f6f5bf32f",
       "outputs": [
         {
           "type": "data",
           "data": {
-            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><ul>\n<li>No s\u00edncrono, o contra-exemplo \u00e9 inevit\u00e1vel. A execu\u00e7\u00e3o \u00e9 \u00fanica e o sistema estabiliza mesmo no estado 5. A P2 falha por causa da din\u00e2mica do jogo.</li>\n<li>No ass\u00edncrono, o contra-exemplo existe porque o solver pode escolher sempre c\u00e9lulas que n\u00e3o mudam, e nunca as que mudariam. As c\u00e9lulas do bloco \u201cquerem\u201d mudar, mas nunca s\u00e3o escolhidas. A P2 falha por causa da liberdade de escolha da transi\u00e7\u00e3o, e n\u00e3o da regra.</li>\n</ul></span>"
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><ul>\n<li>No s\u00edncrono, o contra-exemplo \u00e9 inevit\u00e1vel. A execu\u00e7\u00e3o \u00e9 \u00fanica e o sistema estabiliza mesmo no estado 5. A P2 falha por causa da din\u00e2mica do jogo.</li>\n<li>No ass\u00edncrono, contra-exemplo com 1 estado (la\u00e7o do estado 0 para si pr\u00f3prio,\n  \u22482.5 s): o solver escolhe sempre uma c\u00e9lula cujo valor a regra mant\u00e9m, pelo que\n  o estado nunca muda. A c\u00e9lula <marimo-tex class=\"arithmatex\">||((1,1)||)</marimo-tex> fica permanentemente viva, embora morresse\n  se fosse escolhida (tem 6 vizinhos vivos). A P2 falha por falta de justi\u00e7a\n  (<em>fairness</em>) na escolha da c\u00e9lula, e n\u00e3o por causa da regra.</li>\n</ul></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "xwKe",
+      "code_hash": "907224da38a4180296424f7c28d67118",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"eficiencia-e-escalabilidade\">Efici\u00eancia e escalabilidade</h2>\n<span class=\"paragraph\">Tempos medidos (SEED = 42), mudando o par\u00e2metro <code>N</code>:</span>\n<table>\n<thead>\n<tr>\n<th>N</th>\n<th>Modo</th>\n<th>P1: BMC (<marimo-tex class=\"arithmatex\">||(K=10||)</marimo-tex>)</th>\n<th>P1: k-indu\u00e7\u00e3o (<marimo-tex class=\"arithmatex\">||(alcancavel||)</marimo-tex>)</th>\n<th>P2: BMC com la\u00e7o</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>17</td>\n<td>s\u00edncrono</td>\n<td>6 s \u2014 sem contra-exemplo</td>\n<td>0.5 s \u2014 provada</td>\n<td>6 s \u2014 contra-exemplo</td>\n</tr>\n<tr>\n<td>20</td>\n<td>s\u00edncrono</td>\n<td>8.6 s \u2014 sem contra-exemplo</td>\n<td>1.5 s \u2014 n\u00e3o provada</td>\n<td>20 s \u2014 sem contra-exemplo</td>\n</tr>\n<tr>\n<td>17</td>\n<td>ass\u00edncrono</td>\n<td>121 s \u2014 contra-exemplo</td>\n<td>\u2014</td>\n<td>2.5 s \u2014 contra-exemplo</td>\n</tr>\n</tbody>\n</table>\n<ul>\n<li>O modo ass\u00edncrono \u00e9 muito mais lento porque a sua transi\u00e7\u00e3o tem <marimo-tex class=\"arithmatex\">||(N^4||)</marimo-tex>\n  condi\u00e7\u00f5es por passo, contra <marimo-tex class=\"arithmatex\">||(N^2||)</marimo-tex> no s\u00edncrono.</li>\n<li>Com <marimo-tex class=\"arithmatex\">||(N = 20||)</marimo-tex> a borda \u00e9 diferente e a execu\u00e7\u00e3o n\u00e3o se repete nos primeiros 50\n  estados, pelo que a k-indu\u00e7\u00e3o e o BMC da P2 n\u00e3o chegam a um resultado dentro\n  dos limites usados. Os m\u00e9todos limitados (<em>bounded</em>) dependem do limite\n  escolhido.</li>\n</ul></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "bSZP",
+      "code_hash": "8c617ecdbc1931ba2bf9ab6d64717098",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"conclusao\">Conclus\u00e3o</h2>\n<table>\n<thead>\n<tr>\n<th>Propriedade</th>\n<th>S\u00edncrono</th>\n<th>Ass\u00edncrono</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>P1</strong> \u2014 nunca se alcan\u00e7a o erro</td>\n<td>v\u00e1lida (k-indu\u00e7\u00e3o)</td>\n<td>falsa (contra-exemplo com 10 estados)</td>\n</tr>\n<tr>\n<td><strong>P2</strong> \u2014 nenhuma c\u00e9lula permanentemente constante</td>\n<td>falsa (estado est\u00e1vel)</td>\n<td>falsa (la\u00e7o de 1 estado)</td>\n</tr>\n</tbody>\n</table>\n<span class=\"paragraph\">Resultados para <marimo-tex class=\"arithmatex\">||(N = 17||)</marimo-tex> e <code>SEED = 42</code>. A diferen\u00e7a entre os modos vem do\nn\u00e3o-determinismo da transi\u00e7\u00e3o ass\u00edncrona: o solver pode escolher a c\u00e9lula que\ntransita da forma mais desfavor\u00e1vel.</span></span>"
           }
         }
       ],
