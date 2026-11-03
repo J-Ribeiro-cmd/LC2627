@@ -21,7 +21,14 @@
     {
       "id": "MJUe",
       "code_hash": "54a835e80ca535cbc2b6c2bd8dcb1f8e",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
       "console": []
     },
     {
@@ -53,7 +60,14 @@
     {
       "id": "lEQa",
       "code_hash": "11c6df9abd8368f5f7b963187735756d",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
       "console": []
     },
     {
@@ -72,7 +86,14 @@
     {
       "id": "Xref",
       "code_hash": "279a4521b0a954c68c1936373f9d521b",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
       "console": []
     },
     {
@@ -91,7 +112,14 @@
     {
       "id": "BYtC",
       "code_hash": "830d9ab5cb223874458653a8765c32d8",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
       "console": []
     },
     {
@@ -110,7 +138,14 @@
     {
       "id": "Kclp",
       "code_hash": "979c08dce2909e9ea46300101445de1b",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
       "console": []
     },
     {
@@ -129,7 +164,14 @@
     {
       "id": "Hstk",
       "code_hash": "eef92d886063b508f55af99852e5f3da",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
       "console": []
     },
     {
@@ -148,7 +190,14 @@
     {
       "id": "iLit",
       "code_hash": "a8dfaf736df48e128231874f5e804ff8",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
       "console": []
     },
     {
@@ -167,7 +216,14 @@
     {
       "id": "ROlb",
       "code_hash": "6ec23b17e2040574c4e733b1c54f736b",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
       "console": []
     },
     {
@@ -186,7 +242,14 @@
     {
       "id": "TqIu",
       "code_hash": "b7b0fdd401945fdb9177e3cb840ad463",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
       "console": []
     },
     {
@@ -205,7 +268,14 @@
     {
       "id": "DnEU",
       "code_hash": "d2c72af9e10c8f733f03d9e2c3925d18",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
       "console": []
     },
     {
@@ -224,13 +294,27 @@
     {
       "id": "ecfG",
       "code_hash": "c52a306c6435e7ebe57ef9e9ba9860fc",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
       "console": []
     },
     {
       "id": "Pvdt",
       "code_hash": "d30e039b7e9863a0dc792ec1a316568c",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
       "console": []
     },
     {
@@ -249,8 +333,22 @@
     {
       "id": "aLJB",
       "code_hash": "db0f74ecef92cce5725c583236231cf7",
-      "outputs": [],
-      "console": []
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "=== Al\u00ednea 1: simula\u00e7\u00e3o do modelo (n = 4) ===\n\n3 x 5 (deve terminar em stop com z = 15):\n  Estado 0: pc = init, x = 0, y = 0, z = 0, a = 3, b = 5\n  Estado 1: pc = skip, x = 3, y = 5, z = 0, a = 3, b = 5\n  Estado 2: pc = right, x = 3, y = 5, z = 0, a = 3, b = 5\n  Estado 3: pc = skip, x = 3, y = 4, z = 3, a = 3, b = 5\n  Estado 4: pc = left, x = 3, y = 4, z = 3, a = 3, b = 5\n  Estado 5: pc = skip, x = 6, y = 2, z = 3, a = 3, b = 5\n  Estado 6: pc = left, x = 6, y = 2, z = 3, a = 3, b = 5\n  Estado 7: pc = skip, x = 12, y = 1, z = 3, a = 3, b = 5\n  Estado 8: pc = right, x = 12, y = 1, z = 3, a = 3, b = 5\n  Estado 9: pc = skip, x = 12, y = 0, z = 15, a = 3, b = 5\n  Estado 10: pc = stop, x = 12, y = 0, z = 15, a = 3, b = 5\n  Estado 11: pc = stop, x = 12, y = 0, z = 15, a = 3, b = 5\n\n15 x 15 (deve ir para error por overflow no shift):\n  Estado 0: pc = init, x = 0, y = 0, z = 0, a = 15, b = 15\n  Estado 1: pc = skip, x = 15, y = 15, z = 0, a = 15, b = 15\n  Estado 2: pc = right, x = 15, y = 15, z = 0, a = 15, b = 15\n  Estado 3: pc = skip, x = 15, y = 14, z = 15, a = 15, b = 15\n  Estado 4: pc = left, x = 15, y = 14, z = 15, a = 15, b = 15\n  Estado 5: pc = error, x = 15, y = 14, z = 15, a = 15, b = 15\n  Estado 6: pc = error, x = 15, y = 14, z = 15, a = 15, b = 15\n  Estado 7: pc = error, x = 15, y = 14, z = 15, a = 15, b = 15\n",
+          "mimetype": "text/plain"
+        }
+      ]
     },
     {
       "id": "nHfw",
@@ -268,7 +366,14 @@
     {
       "id": "xXTn",
       "code_hash": "fefae3e59eff68403c995054b408d2d7",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
       "console": []
     },
     {
@@ -287,14 +392,38 @@
     {
       "id": "pHFh",
       "code_hash": "86a445cfb4fd1ad6a1b5e88a22874b36",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
       "console": []
     },
     {
       "id": "NCOB",
       "code_hash": "05a39e9e2d4f4492412f5e18ffdd44d6",
-      "outputs": [],
-      "console": []
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "application/vnd.marimo+mimebundle": {
+              "text/html": "<pre class='text-xs'>True</pre>",
+              "image/png": "data:image/png;base64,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"
+            }
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "=== Al\u00ednea 2: invariante x*y + z == a*b (n = 4) ===\n\nk = 1:\nPasso indutivo falha: a propriedade n\u00e3o \u00e9 1-indutiva\n  Estado 0: pc = left, x = 7, y = 1, z = 14, a = 15, b = 11\n  Estado 1: pc = skip, x = 14, y = 0, z = 14, a = 15, b = 11\n\nk = 2:\nPropriedade provada por 2-indu\u00e7\u00e3o\n",
+          "mimetype": "text/plain"
+        }
+      ]
     },
     {
       "id": "aqbW",
@@ -325,14 +454,38 @@
     {
       "id": "TXez",
       "code_hash": "8c439cad7e1abb9e1c633a7309050014",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
       "console": []
     },
     {
       "id": "dNNg",
       "code_hash": "a54e8f6ba576880bd58d96d3f016f6f8",
-      "outputs": [],
-      "console": []
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "application/vnd.marimo+mimebundle": {
+              "text/html": "<pre class='text-xs'>False</pre>",
+              "image/png": "data:image/png;base64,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"
+            }
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "=== Al\u00ednea 3: seguran\u00e7a, tentativa direta com 'nunca no error' (n = 4, a, b < 4) ===\n\nk = 1:\nPasso indutivo falha: a propriedade n\u00e3o \u00e9 1-indutiva\n  Estado 0: pc = right, x = 5, y = 0, z = 11, a = 0, b = 0\n  Estado 1: pc = error, x = 5, y = 0, z = 11, a = 0, b = 0\n\nk = 2:\nPasso indutivo falha: a propriedade n\u00e3o \u00e9 2-indutiva\n  Estado 0: pc = skip, x = 1, y = 1, z = 15, a = 14, b = 14\n  Estado 1: pc = right, x = 1, y = 1, z = 15, a = 14, b = 14\n  Estado 2: pc = error, x = 1, y = 1, z = 15, a = 14, b = 14\n\nk = 3:\nPasso indutivo falha: a propriedade n\u00e3o \u00e9 3-indutiva\n  Estado 0: pc = right, x = 7, y = 8, z = 2, a = 0, b = 0\n  Estado 1: pc = skip, x = 7, y = 7, z = 9, a = 0, b = 0\n  Estado 2: pc = right, x = 7, y = 7, z = 9, a = 0, b = 0\n  Estado 3: pc = error, x = 7, y = 7, z = 9, a = 0, b = 0\n",
+          "mimetype": "text/plain"
+        }
+      ]
     },
     {
       "id": "yCnT",
@@ -363,7 +516,14 @@
     {
       "id": "kqZH",
       "code_hash": "5feb9ec4729ab79fd2ea9ac131fcc454",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
       "console": []
     },
     {
@@ -382,14 +542,38 @@
     {
       "id": "rEll",
       "code_hash": "104dfd466c8ad570bc7e8472fdb09be3",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
       "console": []
     },
     {
       "id": "dGlV",
       "code_hash": "453a89d8eebb19bf23263c2d5aca5700",
-      "outputs": [],
-      "console": []
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "application/vnd.marimo+mimebundle": {
+              "text/html": "<pre class='text-xs'>True</pre>",
+              "image/png": "data:image/png;base64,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"
+            }
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "=== Al\u00ednea 3: seguran\u00e7a com a propriedade refor\u00e7ada (n = 4, a, b < 4) ===\n\nk = 1:\nPasso indutivo falha: a propriedade n\u00e3o \u00e9 1-indutiva\n  Estado 0: pc = right, x = 15, y = 0, z = 0, a = 0, b = 0\n  Estado 1: pc = skip, x = 15, y = 15, z = 15, a = 0, b = 0\n\nk = 2:\nPropriedade provada por 2-indu\u00e7\u00e3o\n",
+          "mimetype": "text/plain"
+        }
+      ]
     },
     {
       "id": "SdmI",
@@ -420,8 +604,25 @@
     {
       "id": "yOPj",
       "code_hash": "84d2d75fbf61301807b48256b7e76341",
-      "outputs": [],
-      "console": []
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "application/vnd.marimo+mimebundle": {
+              "text/html": "<pre class='text-xs'>False</pre>",
+              "image/png": "data:image/png;base64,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"
+            }
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "=== Al\u00ednea 3: propriedade refor\u00e7ada SEM a restri\u00e7\u00e3o no init (n = 4) ===\n\n(deve falhar no caso base: o erro \u00e9 alcan\u00e7\u00e1vel)\nCaso base falha: a propriedade \u00e9 violada nos primeiros 2 estados\n  Estado 0: pc = init, x = 0, y = 0, z = 0, a = 8, b = 8\n  Estado 1: pc = skip, x = 8, y = 8, z = 0, a = 8, b = 8\n",
+          "mimetype": "text/plain"
+        }
+      ]
     },
     {
       "id": "fwwy",
@@ -439,7 +640,14 @@
     {
       "id": "LJZf",
       "code_hash": "2c42c0af5432024d86e3fb1a5c8b7410",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
       "console": []
     },
     {
@@ -471,7 +679,14 @@
     {
       "id": "mWxS",
       "code_hash": "7652ddb1c93f665766c152a5fb03517d",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
       "console": []
     },
     {
@@ -490,14 +705,38 @@
     {
       "id": "YWSi",
       "code_hash": "d567d7a3c6ab4e390d0bfc4e1682d511",
-      "outputs": [],
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
       "console": []
     },
     {
       "id": "zlud",
       "code_hash": "5f8e7ff37301975e13efa1753ba28cc4",
-      "outputs": [],
-      "console": []
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "application/vnd.marimo+mimebundle": {
+              "text/html": "<pre class='text-xs'>True</pre>",
+              "image/png": "data:image/png;base64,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"
+            }
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "=== Al\u00ednea 4: termina\u00e7\u00e3o para quaisquer a e b (n = 4) ===\n\n1. O variante nunca \u00e9 negativo:\nPropriedade provada por 1-indu\u00e7\u00e3o\n\n2. O variante desce sempre ou chega a 0:\nPropriedade provada por 1-indu\u00e7\u00e3o\n\n3. Quando o variante \u00e9 0, o programa terminou:\nPropriedade provada por 1-indu\u00e7\u00e3o\n",
+          "mimetype": "text/plain"
+        }
+      ]
     },
     {
       "id": "tZnO",
@@ -515,8 +754,22 @@
     {
       "id": "xvXZ",
       "code_hash": "cca4dc251a62e9f05ffd136f72f9dffa",
-      "outputs": [],
-      "console": []
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "=== Al\u00edneas 3 e 4 com outros tamanhos de n ===\n\n--- n = 6 ---\nAl\u00ednea 3 (seguro_forte, k = 2):\nPropriedade provada por 2-indu\u00e7\u00e3o\nAl\u00ednea 4 (as tr\u00eas condi\u00e7\u00f5es do variante, k = 1):\nPropriedade provada por 1-indu\u00e7\u00e3o\nPropriedade provada por 1-indu\u00e7\u00e3o\nPropriedade provada por 1-indu\u00e7\u00e3o\n\n--- n = 8 ---\nAl\u00ednea 3 (seguro_forte, k = 2):\nPropriedade provada por 2-indu\u00e7\u00e3o\nAl\u00ednea 4 (as tr\u00eas condi\u00e7\u00f5es do variante, k = 1):\nPropriedade provada por 1-indu\u00e7\u00e3o\nPropriedade provada por 1-indu\u00e7\u00e3o\nPropriedade provada por 1-indu\u00e7\u00e3o\n",
+          "mimetype": "text/plain"
+        }
+      ]
     },
     {
       "id": "CLip",
