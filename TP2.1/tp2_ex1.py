@@ -283,7 +283,6 @@ def _(Solver, declare, init, regra_B3S23, vizinhos_vivos):
               "| atual:", _m.eval(_s[_i][_j]),
               "| vizinhos vivos:", _m.eval(vizinhos_vivos(_s, _i, _j)),
               "| próximo:", _m.eval(regra_B3S23(_s, _i, _j)))
-
     return
 
 
@@ -460,6 +459,17 @@ def _(N, Solver, declare, init, is_true, mostra_estado, sat, trans):
 @app.cell(hide_code=True)
 def _(mo):
     mo.md(r"""
+    No estado 1 o centro do bloco morre e nascem células à volta,
+    como previsto no teste da regra. Junto à margem esquerda nascem células porque
+    têm células iniciais vivas como vizinhas. No modo assíncrono muda no máximo uma
+    célula por passo.
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
     ## Propriedade P1 — nunca se alcança o estado de erro
 
     A propriedade é um invariante (propriedade de **segurança**):
@@ -536,6 +546,177 @@ def _(mo):
       cada passo, uma célula do bloco inicial que morre, nunca as que nasceriam junto
       à margem. Como o bloco tem 9 células e só muda uma por transição, são precisos
       pelo menos 9 passos: o contra-exemplo é mínimo.
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    ### Prova da P1 por k-indução (modo síncrono)
+
+    O BMC só garante a propriedade nos primeiros $K$ estados. Para a provar em
+    qualquer execução usamos **k-indução** (ficha 8), que verifica:
+
+    - **caso base** — nos primeiros $k$ estados a partir do estado inicial o
+      invariante nunca falha;
+    - **passo indutivo** — para quaisquer $k$ estados consecutivos ligados por
+      transições onde o invariante vale, o invariante vale também no estado seguinte.
+
+    Ambas as condições são testadas procurando contra-exemplos com o solver. No modo
+    assíncrono a P1 já foi refutada pelo BMC, pelo que a k-indução só se aplica ao
+    modo síncrono.
+    """)
+    return
+
+
+@app.cell
+def _(Not, Or, Solver, sat):
+    def kinducao_always(declare, init, trans, inv, k):
+        # caso base: k estados a partir do init, e o invariante falha em algum deles
+        estados = [declare(i) for i in range(k)]
+        solver = Solver()
+        solver.add(init(estados[0]))
+        for i in range(k - 1):
+            solver.add(trans(estados[i], estados[i + 1]))
+        solver.add(Or([Not(inv(e)) for e in estados]))
+        if solver.check() == sat:
+            print(f"k = {k}: falha no caso base (a propriedade é falsa)")
+            return False
+
+        # passo indutivo: k+1 estados quaisquer ligados por transições,
+        # o invariante vale nos k primeiros e falha no último
+        estados = [declare(i) for i in range(k + 1)]
+        solver = Solver()
+        for i in range(k):
+            solver.add(trans(estados[i], estados[i + 1]))
+        for i in range(k):
+            solver.add(inv(estados[i]))
+        solver.add(Not(inv(estados[k])))
+        if solver.check() == sat:
+            print(f"k = {k}: falha no passo indutivo")
+            return False
+
+        print(f"k = {k}: propriedade provada por k-indução")
+        return True
+
+    return (kinducao_always,)
+
+
+@app.cell
+def _(SINCRONO, declare, init, kinducao_always, nao_erro, time, trans):
+    # tenta provar a P1 (invariante nao_erro) por k-indução, para k = 1, ..., 6
+    if SINCRONO:
+        for _k in range(1, 7):
+            _inicio = time.time()
+            _ok = kinducao_always(declare, init, trans, nao_erro, _k)
+            print(f"   tempo: {time.time() - _inicio:.2f} s")
+            if _ok:
+                break
+    else:
+        print("No modo assíncrono a P1 é falsa (contra-exemplo do BMC).")
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    O passo indutivo falha porque o solver encontra estados **não alcançáveis** a
+    partir do estado inicial (por exemplo, poucas células vivas isoladas que morrem
+    no passo seguinte). É preciso um invariante **mais forte**.
+
+    Como a transição síncrona é determinista, a execução é única e, a partir de certo
+    estado, repete-se. Calculamos com o solver a lista dos estados alcançáveis
+    $s_0, \dots, s_m$ (até à primeira repetição) e usamos o invariante
+    $$alcancavel(s) \equiv \bigvee_{i=0}^{m} (s = s_i)$$
+    que é indutivo (o sucessor de cada $s_i$ está na lista) e mais forte que
+    $\neg erro$ (nenhum $s_i$ tem todas as células mortas).
+    """)
+    return
+
+
+@app.cell
+def _(And, BoolVal, N, Or, Solver, declare, init, is_true, trans):
+    def estados_alcancaveis(L):
+        # gera a execução síncrona com L estados e devolve os estados distintos,
+        # até à primeira repetição, como matrizes de True/False
+        estados = [declare(i) for i in range(L)]
+        solver = Solver()
+        solver.add(init(estados[0]))
+        for i in range(L - 1):
+            solver.add(trans(estados[i], estados[i + 1]))
+        solver.check()
+        m = solver.model()
+        lista = []
+        for e in estados:
+            valores = tuple(tuple(is_true(m.eval(e[i][j])) for j in range(1, N + 1))
+                            for i in range(1, N + 1))
+            if valores in lista:      # o estado repete-se: a execução entrou em ciclo
+                break
+            lista.append(valores)
+        return lista
+
+
+    def faz_invariante(lista):
+        # constrói o predicado "o estado s é um dos estados da lista"
+        def alcancavel(s):
+            opcoes = []
+            for v in lista:
+                iguais = []
+                for i in range(1, N + 1):
+                    for j in range(1, N + 1):
+                        iguais.append(s[i][j] == BoolVal(v[i - 1][j - 1]))
+                opcoes.append(And(iguais))
+            return Or(opcoes)
+        return alcancavel
+
+    return estados_alcancaveis, faz_invariante
+
+
+@app.cell
+def _(
+    SINCRONO,
+    Solver,
+    declare,
+    erro,
+    estados_alcancaveis,
+    faz_invariante,
+    init,
+    kinducao_always,
+    time,
+    trans,
+):
+    if SINCRONO:
+        _L = 50   # número máximo de estados a gerar para encontrar o ciclo
+        _lista = estados_alcancaveis(_L)
+        print("estados alcançáveis distintos:", len(_lista))
+        if len(_lista) == _L:
+            print(f"aviso: a execução não se repetiu nos primeiros {_L} estados; a lista pode estar incompleta")
+        _alcancavel = faz_invariante(_lista)
+
+        # 1) o invariante é mais forte que nao_erro: nenhum estado alcançável é de erro
+        _s = declare(0)
+        _solver = Solver()
+        _solver.add(_alcancavel(_s), erro(_s))
+        print("alcancavel ∧ erro:", _solver.check(), "(esperado: unsat)")
+
+        # 2) o invariante prova-se por k-indução com k = 1
+        _inicio = time.time()
+        kinducao_always(declare, init, trans, _alcancavel, 1)
+        print(f"   tempo: {time.time() - _inicio:.2f} s")
+    else:
+        print("No modo assíncrono a P1 é falsa (contra-exemplo do BMC).")
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    **Resultado.** Com o invariante $\neg erro$ o passo indutivo falha (para os
+    valores de $k$ testados), por causa de estados não alcançáveis. Com o invariante
+    mais forte $alcancavel$ (6 estados distintos) a k-indução prova a propriedade
+    com $k = 1$, e o solver confirma que $alcancavel \wedge erro$ é insatisfazível.
+    Logo, **no modo síncrono a P1 é válida**: nunca se alcança o estado de erro.
     """)
     return
 
@@ -637,7 +818,51 @@ def _(mo):
     mo.md(r"""
     - No síncrono, o contra-exemplo é inevitável. A execução é única e o sistema estabiliza mesmo no estado 5. A P2 falha por causa da dinâmica do jogo.
 
-    - No assíncrono, o contra-exemplo existe porque o solver pode escolher sempre células que não mudam, e nunca as que mudariam. As células do bloco “querem” mudar, mas nunca são escolhidas. A P2 falha por causa da liberdade de escolha da transição, e não da regra.
+    - No assíncrono, contra-exemplo com 1 estado (laço do estado 0 para si próprio,
+      ≈2.5 s): o solver escolhe sempre uma célula cujo valor a regra mantém, pelo que
+      o estado nunca muda. A célula $(1,1)$ fica permanentemente viva, embora morresse
+      se fosse escolhida (tem 6 vizinhos vivos). A P2 falha por falta de justiça
+      (*fairness*) na escolha da célula, e não por causa da regra.
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    ## Eficiência e escalabilidade
+
+    Tempos medidos (SEED = 42), mudando o parâmetro `N`:
+
+    | N  | Modo       | P1: BMC ($K=10$) | P1: k-indução ($alcancavel$) | P2: BMC com laço |
+    |----|------------|------------------|------------------------------|------------------|
+    | 17 | síncrono   | 6 s — sem contra-exemplo | 0.5 s — provada | 6 s — contra-exemplo |
+    | 20 | síncrono   | 8.6 s — sem contra-exemplo | 1.5 s — não provada | 20 s — sem contra-exemplo |
+    | 17 | assíncrono | 121 s — contra-exemplo | — | 2.5 s — contra-exemplo |
+
+    - O modo assíncrono é muito mais lento porque a sua transição tem $N^4$
+      condições por passo, contra $N^2$ no síncrono.
+    - Com $N = 20$ a borda é diferente e a execução não se repete nos primeiros 50
+      estados, pelo que a k-indução e o BMC da P2 não chegam a um resultado dentro
+      dos limites usados. Os métodos limitados (*bounded*) dependem do limite
+      escolhido.
+    """)
+    return
+
+
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    ## Conclusão
+
+    | Propriedade | Síncrono | Assíncrono |
+    |---|---|---|
+    | **P1** — nunca se alcança o erro | válida (k-indução) | falsa (contra-exemplo com 10 estados) |
+    | **P2** — nenhuma célula permanentemente constante | falsa (estado estável) | falsa (laço de 1 estado) |
+
+    Resultados para $N = 17$ e `SEED = 42`. A diferença entre os modos vem do
+    não-determinismo da transição assíncrona: o solver pode escolher a célula que
+    transita da forma mais desfavorável.
     """)
     return
 
