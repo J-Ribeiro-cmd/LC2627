@@ -958,5 +958,15 @@ def _(mo):
     return
 
 
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    ## Conversa com a IA
+
+    O trabalho foi desenvolvido com a ajuda de um assistente de IA. A conversa completa pode ser consultada aqui: [conversa com o assistente](https://claude.ai/share/02bb724e-4b6d-40a0-934d-865a9608c41a)
+    """)
+    return
+
+
 if __name__ == "__main__":
     app.run()
