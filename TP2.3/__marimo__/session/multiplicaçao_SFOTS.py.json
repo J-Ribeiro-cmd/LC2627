@@ -530,6 +530,19 @@
         }
       ],
       "console": []
+    },
+    {
+      "id": "YECM",
+      "code_hash": "bfd111730581fd2524af753e4ea8503d",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h2 id=\"conversa-com-a-ia\">Conversa com a IA</h2>\n<span class=\"paragraph\">O trabalho foi desenvolvido com a ajuda de um assistente de IA. A conversa completa pode ser consultada aqui: <a href=\"https://claude.ai/share/02bb724e-4b6d-40a0-934d-865a9608c41a\" rel=\"noopener noreferrer\" target=\"_blank\">conversa com o assistente</a></span></span>"
+          }
+        }
+      ],
+      "console": []
     }
   ]
 }
