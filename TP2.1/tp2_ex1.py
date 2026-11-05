@@ -867,5 +867,17 @@ def _(mo):
     return
 
 
+@app.cell(hide_code=True)
+def _(mo):
+    mo.md(r"""
+    ## Diálogo com ferramentas LLM
+
+    O desenvolvimento deste trabalho foi apoiado por um assistente de IA (Claude).
+    A conversa, com as dúvidas colocadas, o código revisto e as decisões de
+    modelação discutidas, está disponível em: https://claude.ai/share/a9a26b0b-5df8-4c50-afe8-43780ef20dc5
+    """)
+    return
+
+
 if __name__ == "__main__":
     app.run()
