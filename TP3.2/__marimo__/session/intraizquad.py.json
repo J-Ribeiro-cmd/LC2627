@@ -1,0 +1,233 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.25.0",
+    "script_metadata_hash": null
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": "54a835e80ca535cbc2b6c2bd8dcb1f8e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "MJUe",
+      "code_hash": "ac9e4428431f809c34005ac476236305",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<marimo-mermaid data-diagram='&quot;&#92;ngraph TD&#92;n    system([&#92;&quot;system: havoc n&#92;&quot;]) -- &#92;&quot;0 \u2264 n &#92;u003c B \u2227 r = 0 \u2227 s = 1 \u2227 t = 1&#92;&quot; --&#92;u003e loop&#92;n    loop{&#92;&quot;loop&#92;&quot;} -- &#92;&quot;s \u2264 n&#92;&quot; --&#92;u003e body&#92;n    loop -- &#92;&quot;s &#92;u003e n&#92;&quot; --&#92;u003e stop([&#92;&quot;stop&#92;&quot;])&#92;n    body[&#92;&quot;body: r, t = r+1, t+2 ; s = s+t&#92;&quot;] -- &#92;&quot;\u00acoverflow&#92;&quot; --&#92;u003e loop&#92;n    body -- &#92;&quot;overflow&#92;&quot; --&#92;u003e error([&#92;&quot;error&#92;&quot;])&#92;n&quot;'></marimo-mermaid>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "vblA",
+      "code_hash": "fc4abd7aadf47a75c3923a4586bc5dac",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "LoJe",
+      "code_hash": "71feec9ece5ed86d2ce19f2eb8657ee6",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "bkHC",
+      "code_hash": "be7d16d5b4e1b0c19dbfe33580db8bec",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "system -> loop : And(n_ >= 0, n_ < 10, r_ == 0, s_ == 1, t_ == 1)\nloop -> body : And(s <= n, And(n_ == n, r_ == r, s_ == s, t_ == t))\nloop -> stop : And(s > n, And(n_ == n, r_ == r, s_ == s, t_ == t))\nbody -> loop : And(s + t + 2 <= 15,\n    r_ == r + 1,\n    t_ == t + 2,\n    s_ == s + t + 2,\n    n_ == n)\nbody -> error : And(s + t + 2 > 15, And(n_ == n, r_ == r, s_ == s, t_ == t))\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "lEQa",
+      "code_hash": "e585521127822fd2933cec8ef77f394e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "PKri",
+      "code_hash": "1ed52d2a7f0ba74fdd265befbc29c069",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/html": "<pre class='text-xs'>False</pre>"
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "seguro at\u00e9 6 itera\u00e7\u00f5es do ciclo\nk = 3: INSEGURO, por exemplo com n = 9\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "Xref",
+      "code_hash": "74b2a3bda088df603445c03bc9446f6c",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "RNrD",
+      "code_hash": "22fcfc826edf637393c068b1a5c49344",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "sat\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "SMgs",
+      "code_hash": "17e428bba3d4c99a5b3a88a75896098d",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "SuTq",
+      "code_hash": "2eaf5804085cc6c66548bda845be14a4",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "W = 4, B = 9: sat\nW = 4, B = 10: unsat\nW = 6, B = 49: sat\nW = 6, B = 50: unsat\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "DnXL",
+      "code_hash": "767d0e8cc6307f95f9c091588366cab0",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "MArh",
+      "code_hash": "0f11504a45f98265b0b1937344edfa21",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "Int    W=4 B=9  pre: (sat, 0.09)  pos: (sat, 0.37)\nBitVec W=4 B=9  pre: (sat, 1.89)  pos: (sat, 1.16)\nInt    W=4 B=10  pre: (unsat, 0.08)  pos: (unsat, 0.09)\nBitVec W=4 B=10  pre: (unsat, 1.87)  pos: (unsat, 1.83)\nInt    W=6 B=49  pre: (sat, 1.41)  pos: (sat, 0.74)\nBitVec W=6 B=49  pre: (unknown, 20.44)  pos: (unknown, 20.31)\nInt    W=6 B=50  pre: (unsat, 0.16)  pos: (unsat, 0.15)\nBitVec W=6 B=50  pre: (unknown, 20.31)  pos: (unknown, 20.23)\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    },
+    {
+      "id": "buWn",
+      "code_hash": "8d00fc2dd3e4b5ab3e551b83db2e27fb",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": [
+        {
+          "type": "stream",
+          "name": "stdout",
+          "text": "Int W=8 B=225  pre: (sat, 2.26)  pos: (sat, 6.28)\nInt W=10 B=961  pre: (sat, 52.76)  pos: (sat, 35.82)\nInt W=12 B=3969  pre: (unknown, 60.01)  pos: (unknown, 60.0)\n",
+          "mimetype": "text/plain"
+        }
+      ]
+    }
+  ]
+}
